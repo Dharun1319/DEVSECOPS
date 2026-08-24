@@ -1,0 +1,21 @@
+# Install once if needed:
+# install.packages("DiagrammeR")
+# install.packages("dygraphs")
+# install.packages("xts")
+
+library(DiagrammeR)
+library(dygraphs)
+library(xts)
+
+# ------------------------------------------------------------
+# EXPERIMENT 40
+# End-to-End DevSecOps Pipeline Security Simulation and Evaluation
+# Type: Dynamic -> dygraph
+# ------------------------------------------------------------
+x <- xts(cbind(
+  Build = c(70,72,75,78,80,82,84,86,88,90),
+  Security = c(60,64,68,72,75,78,81,84,87,90),
+  Deployment = c(55,60,65,68,72,76,80,84,87,91)
+), order.by=as.Date("2026-11-09")+0:9)
+dygraph(x, main="End-to-End DevSecOps Pipeline")
+
