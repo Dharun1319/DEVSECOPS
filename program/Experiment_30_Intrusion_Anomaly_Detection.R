@@ -8,3 +8,4 @@ x <- xts(cbind(
   Anomaly = c(1,2,1,3,10,2,1,8,2,1)
 ), order.by=as.Date("2026-10-16")+0:9)
 dygraph(x, main="Intrusion and Anomaly Detection")
+
